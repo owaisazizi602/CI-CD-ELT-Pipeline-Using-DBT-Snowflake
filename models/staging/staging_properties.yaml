@@ -1,0 +1,11 @@
+sources:
+  - name: "owais resources"
+
+    database: SNOWFLAKEDBT
+
+    schema: RAW
+
+    tables:
+      - name: RAW_CUSTOMERS
+      - name: RAW_PAYMENTS
+      - name: RAW_ORDERS
