@@ -1,0 +1,1 @@
+select * from {{source("owais resources","RAW_PAYMENTS")}}
